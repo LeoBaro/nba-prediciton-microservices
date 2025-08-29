@@ -1,4 +1,7 @@
 # FantaNBA portal
+
+This is a learning project, demonstrating scalable application architecture, microservices design, containerization, and cloud deployment practices - all applied to the domain of fantasy basketball.
+
 The application is composed by the following micro-services:
 * FantaNBA front-end service: [README](web_server/README.md)
 * FantaNBA data-preprocessing service: [README](data_preprocessing/README.md)
