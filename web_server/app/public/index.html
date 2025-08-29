@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <script src="/script.js" defer></script>
+    <title>Fanta NBA</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to the FANTA NBA SERVICE</h1>
+
+        <div id="overview">
+            <h2>Overview</h2>
+            <div>
+                <h3>Trained Models</h3>
+                <ul id="trainedModelsList"></ul>
+            </div>
+            <div>
+                <h3>Queue Length</h3>
+                <p id="queueLength"></p>
+            </div>
+            <div>
+                <h3>Training Results</h3>
+                <table id="trainingResultsTable" class="table table-striped">
+                    <thead>
+                        <tr>                            
+                            <th>Timestamp</th>
+                            <th>Id</th>
+                            <th>Model type</th>
+                            <th>Message</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <div>
+                <h3>Inference Results</h3>
+                <table id="inferenceResultsTable" class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>Home Team Winning Percentage</th>
+                            <th>Host Team Winning Percentage</th>
+                            <th>Message</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="training">
+            <h2>Training</h2>
+            <div class="form-group">
+                <label for="modelType">Model Type:</label>
+                <select id="modelType" class="form-control">
+                    <option value="random-forest">Random Forest</option>
+                    <option value="logistic-regression">Logistic Regression</option>
+                </select>
+            </div>
+            <button class="btn btn-primary" onclick="trainModel()">Train Model</button>
+            <div id="train-output" class="mt-3"></div>
+        </div>
+
+        <div id="inference">
+            <h2>Inference</h2>
+            <div class="form-group">
+                <select class="form-control" id="homeTeam"></select>
+            </div>
+            <div class="form-group">
+                <select class="form-control" id="hostTeam"></select>
+            </div>
+            <div class="form-group">
+                <label for="trainedModel">Trained Model:</label>
+                <select id="trainedModel" class="form-control">                 
+                </select>
+            </div>
+            <button class="btn btn-success" onclick="makeInference()">Make Inference</button>
+            <div id="inference-output" class="mt-3"></div>
+        </div>
+
+        <div id="error-container"></div>
+
+    </div>
+
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+    "ml_manager_service": {
+        "host": "mlmanager-service",
+        "port": "5001"
+    }
+}

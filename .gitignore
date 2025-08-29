@@ -1,0 +1,8 @@
+web_server/node_modules
+**/*env
+*/*.egg-info
+dg-env
+**/*.pyc
+**/*-checkpoint.ipynb
+**/.ipynb_checkpoints
+logs
